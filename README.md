@@ -69,7 +69,6 @@ Note: On Android 13 it cause issue of Ui crashes and reboot so no recommended mo
     └── mkdtbimg.py                            # Packages compiled exynos3830.dtb into flashable dtb.img
 ```
 
-&lt;/details&gt;
 
 ## Key Workflow Options
 
@@ -90,7 +89,6 @@ Note: On Android 13 it cause issue of Ui crashes and reboot so no recommended mo
 | `cpu_governor` / `cpu_idle_teo` | `schedutil` / `true` | All 7 CPU governors built in + TEO idle governor |
 | `selinux` | `enforcing` | `enforcing` (recommended) or `permissive` |
 
-&lt;/details&gt;
 
 > [!CAUTION]
 > Always keep a working backup of your stock `boot.img` before testing new builds, overclocking, undervolting, or applying KPM patches. Undervolting and aggressive overclocking depend on your individual silicon lottery.
