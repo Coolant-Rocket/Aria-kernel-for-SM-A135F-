@@ -1,5 +1,4 @@
-[Uploading Readme.md…]()
-&lt;div align=&quot;center&quot;&gt;
+
 
 # Camp Kernel — Samsung Galaxy A13 (`SM-A135F`)
 
