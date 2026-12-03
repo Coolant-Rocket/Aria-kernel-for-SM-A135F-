@@ -23,7 +23,7 @@ No bulky kernel source is stored in this repository. Everything is built cleanly
 | **Performance & Power** | Optional CPU UC/OC (`130–2314 MHz`), GPU OC (`100–1196 MHz` + Mali adaptive PM, plus A12s minimal GPU rows from [ProjectDozG/android_kernel_samsung_a12s](https://github.com/ProjectDozG/android_kernel_samsung_a12s)), safe kernel-margin undervolting, all 7 CPU governors built in, **BBR + `fq_codel`**, `HZ=300`, **LZ4**, and **KSM** |
 
 > [!IMPORTANT]
-> **Verified on Android 14,15,16+.** Camp Kernel (`Image` + `dtb.img`) is built  and verified booting with SukiSU, SuSFS, NoMount, BORE, Maple, and manager-patched KPM active on Android 14. Always flash **both** `Image` and `dtb.img` together so CPU/GPU frequency tables stay in sync.
+> **Verified on Android 14,15,16+.** Camp Kernel (`Image` + `dtb.img`) is built  and verified booting with SukiSU, SuSFS, NoMount, BORE, Maple, and manager-patched KPM active on these mentioned Android versions. Always flash **both** `Image` and `dtb.img` together so CPU/GPU frequency tables stay in sync.
 Note: On Android 13 it cause issue of Ui crashes and reboot so no recommended move to Android 14+ and above (like port or custom roms AOSP)
 
 ## Quick Start
