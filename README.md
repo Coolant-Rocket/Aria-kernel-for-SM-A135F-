@@ -4,7 +4,6 @@
 
 **Modernizing Linux 4.19 Non-GKI on Exynos 850 with Upstream CIP Security, SukiSU, Native KPM, SuSFS, NoMount, BORE & Maple**
 
-&lt;/div&gt;
 
 > [!TIP]
 > **Built for longevity, tuned for daily smoothness.** Legacy Non-GKI 4.19 devices shouldn't be left behind — **Camp Kernel** brings modern upstream security updates, next-gen root & hiding frameworks, and desktop-class scheduling right to your Galaxy A13 via a fully automated GitHub Actions pipeline.
